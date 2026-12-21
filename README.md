@@ -1,8 +1,8 @@
-# current-pacific-de-id-west-papua-leopard-tanks
+# moana-melanesia-de-id-west-papua-leopard-tanks-master-litigation
 
 **Track:** `Current` (Track B) - **Continent:** `pacific` - **Offending nation:** `DE` - **Location:** `ID-West-Papua` - **Event:** German Leopard battle tank supply to Indonesian forces (West Papua deployment context)
 
-This repository is a **GRA Track-B per-nation foundation repo**, created 2026-12-18 by the owner-directed split of `current-pacific-us-id-west-papua-december-2026-unrest` (whose offending nation is `US` / Freeport-McMoRan as main culprit). Naming contract v1: see `GlobalRestitutionAlliance/ops-meta-repo-registry`.
+This repository is a **GRA Track-B per-nation foundation repo**, created 2026-12-18 by the owner-directed split of `moana-melanesia-us-id-west-papua-december-2026-unrest-master-litigation` (whose offending nation is `US` / Freeport-McMoRan as main culprit). Naming contract v1: see `GlobalRestitutionAlliance/ops-meta-repo-registry`.
 
 ## Scope
 
