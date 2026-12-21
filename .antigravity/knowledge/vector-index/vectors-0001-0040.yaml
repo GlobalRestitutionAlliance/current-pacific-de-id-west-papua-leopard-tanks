@@ -1,0 +1,408 @@
+vector_index:
+  scope: "DE arms-transfer conduct in West Papua (DE)"
+  total_vectors: 40
+  index_total: 40
+  catalog_items: 2
+  evidence_families: 20
+  verification_status: PENDING_PRIMARY_SOURCE
+  vectors:
+  - vector_id: "DE-VEC-0001"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0002"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0003"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0004"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0005"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0006"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0007"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0008"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0009"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0010"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0011"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0012"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0013"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0014"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0015"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0016"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0017"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "UN documents"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0018"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0019"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0020"
+    item_id: "DE-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Claim OT-06 - Leopard battle tanks supplied to Indonesian forces (OT-06 Germany portion) [A-52 Government of Germany]"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0021"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0022"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0023"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0024"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0025"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0026"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0027"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0028"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0029"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0030"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0031"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0032"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0033"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0034"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0035"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0036"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0037"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "UN documents"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0038"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0039"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "DE-VEC-0040"
+    item_id: "DE-ITEM-0002"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Academic/legal analyses citing Germany Leopard tank supply to Indonesian forces (OT-06 Germany portion)"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.bundesarchiv.de"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
